@@ -1,4 +1,4 @@
-Flutter Movie App
+# Flutter Movie App
 
 A modern and responsive Movie App built with Flutter that fetches data from the TMDB API (via RapidAPI).
 Browse trending movies, search for your favorites, check detailed info, and add movies to your personal watchlist.
