@@ -13,8 +13,6 @@ Browse trending movies, search for your favorites, check detailed info, and add 
 
 📌 Add to Watchlist – Save movies for later viewing
 
-🌙 Dark/Light Mode Support (optional if you added it)
-
 📱 Cross-platform – Works on Android & iOS
 
 🛠️ Tech Stack
@@ -25,7 +23,6 @@ Language: Dart
 
 API: TMDB via RapidAPI
 
-State Management: Provider / GetX / Riverpod (mention what you used)
 
 🚀 Getting Started
 Prerequisites
