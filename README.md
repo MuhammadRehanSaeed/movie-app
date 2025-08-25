@@ -1,16 +1,68 @@
-# movie_app
+Flutter Movie App
 
-A new Flutter project.
+A modern and responsive Movie App built with Flutter that fetches data from the TMDB API (via RapidAPI).
+Browse trending movies, search for your favorites, check detailed info, and add movies to your personal watchlist.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+🎥 Browse Movies – Trending, Popular, and Top Rated
 
-A few resources to get you started if this is your first Flutter project:
+🔍 Search Functionality – Quickly find any movie
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+📄 Movie Detail Page – Title, description, rating, release date, and more
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+📌 Add to Watchlist – Save movies for later viewing
+
+🌙 Dark/Light Mode Support (optional if you added it)
+
+📱 Cross-platform – Works on Android & iOS
+
+🛠️ Tech Stack
+
+Framework: Flutter
+
+Language: Dart
+
+API: TMDB via RapidAPI
+
+State Management: Provider / GetX / Riverpod (mention what you used)
+
+🚀 Getting Started
+Prerequisites
+
+Install Flutter SDK
+
+Create a free RapidAPI
+ account and subscribe to the TMDB API
+
+Installation
+
+Clone the repository
+
+git clone https://github.com/MuhammadRehanSaeed/movie-app.git
+cd movie-app
+
+
+Install dependencies
+
+flutter pub get
+
+
+Add your API Key
+
+Create a .env file or directly add your RapidAPI TMDB key inside the project where you fetch data.
+
+Run the app
+
+flutter run
+
+
+📌 Roadmap / Future Enhancements
+
+🔖 User authentication for personalized watchlists
+
+📺 TV Shows & Series support
+
+🌍 Multi-language support
+
+💾 Offline mode with local storage
